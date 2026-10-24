@@ -3,9 +3,9 @@
 student 🧑‍🎓 | AI 🤖 | building cool things 🚀 | tech enthusiast 
 
 ### About Me
-- Exploring AI tools
-- Experimenting with new technologies
-- Interested in home lab, cloud computing, and electronics
+- Exploring AI tools!
+- Testing new technologies :)
+- Interested in home lab and electronics!
 
 ### Currently Exploring
 - Agentic coding tools eg. @claude & @codex 
