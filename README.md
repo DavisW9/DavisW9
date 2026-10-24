@@ -1,6 +1,6 @@
 # Hi, I'm Davis 👋
 
-student 🧑‍🎓 | AI 🤖 | building cool things 🚀 | tech enthusiast 
+student 🧑‍🎓 | AI 🤖 | building cool things 🚀 | tech enthusiast ⚡️
 
 ### About Me
 - Exploring AI tools!
