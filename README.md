@@ -1,4 +1,4 @@
-# Hi, I'm [![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&pause=1000&color=000000&width=435&lines=Davis)](https://git.io/typing-svg) 👋
+# Hi, I'm Davis, 👋
 
 student 🧑‍🎓 | AI 🤖 | building cool things 🚀 | tech enthusiast ⚡️
 
