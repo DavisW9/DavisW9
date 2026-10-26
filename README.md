@@ -1,4 +1,4 @@
-# Hi, I'm Davis, 👋
+# Hi, I'm Davis ![TikTok Verified](https://img.icons8.com/color/48/tiktok-verified-account.png)
 
 student 🧑‍🎓 | AI 🤖 | building cool things 🚀 | tech enthusiast ⚡️
 
