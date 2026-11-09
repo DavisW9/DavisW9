@@ -1,18 +1,1 @@
-# Hi, I'm Davis ![TikTok Verified](https://img.icons8.com/color/48/tiktok-verified-account.png)
-
-student 🧑‍🎓 | AI 🤖 | building cool things 🚀 | tech enthusiast ⚡️
-
-### About Me 🐸
-- Exploring AI tools!
-- Testing new technologies :)
-- Interested in home lab and electronics!
-
-### Currently Exploring 🌎
-- Agentic coding tools eg. @claude & @codex 
-- Web development (next.js framework!)
-- Developer tools (jetbrains!)
-
-### Current Project 🔥
-
-https://slerpee.com -- An SEO extension designed to help make search results worth clicking! :)
-
+[![Discord Presence](https://lanyard.cnrad.dev/api/94490510688792576?theme=light&bg=809ecf&animated=false&hideDiscrim=true&borderRadius=30px&idleMessage=Probably%20doing%20something%20else...)](https://mastodon.social/@dw9)
