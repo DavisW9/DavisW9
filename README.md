@@ -1,2 +1,1 @@
-[![Mastodon presence](https://YOUR-HOST/api/card.svg?acct=dw9%40mastodon.social&instance=mastodon.social&theme=light&accent=%236464af)](https://mastodon.social/@dw9)
-
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?DavisW9=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
