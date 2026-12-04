@@ -9,7 +9,7 @@
 
 ## 📊 GitHub stats
 
-[![Davis's GitHub stats](https://github-stats-extended.vercel.app/api?username=davisw9)](https://github.com/stats-organization/github-stats-extended)
+[[![Davis's GitHub stats](https://github-stats-extended.vercel.app/api?username=davisw9)](https://github.com/stats-organization/github-stats-extended)](https://join.slack.com/t/githubcontributions/shared_invite/zt-4j69cukbn-Nug9eW8HCpt6mX13_zS26w)
 
 ---
 
