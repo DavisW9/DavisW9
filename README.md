@@ -11,9 +11,9 @@
 I like making things for the web and small computers you can carry around.<br>
 Curious by nature. Always building something cool.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-daviswatson.site-192238?style=for-the-badge&logo=googlechrome&logoColor=73DDF7)](https://daviswatson.site)
-[![DEV](https://img.shields.io/badge/DEV-@DavisW9-192238?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/davisw9)
-[![Hackaday](https://img.shields.io/badge/HACKADAY-@DavisW9-192238?style=for-the-badge&logo=hackaday&logoColor=white)](https://hackaday.io/DavisW9)
+[![Portfolio](assets/portfolio.svg)](https://daviswatson.site)
+[![DEV](assets/dev.svg)](https://dev.to/davisw9)
+[![Hackaday](assets/hackaday.svg)](https://hackaday.io/DavisW9)
 
 </div>
 
@@ -59,9 +59,9 @@ Curious by nature. Always building something cool.
 
 <div align="center">
 
-[![Bluesky](https://img.shields.io/badge/BLUESKY-@DW9X-192238?style=for-the-badge&logo=bluesky&logoColor=66AFFF)](https://bsky.app/profile/dw9x.bsky.social)
-[![Mastodon](https://img.shields.io/badge/MASTODON-@DW9-192238?style=for-the-badge&logo=mastodon&logoColor=B99AFF)](https://mastodon.social/@dw9)
-[![GitHub](https://img.shields.io/badge/GITHUB-@DavisW9-192238?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DavisW9)
+[![Bluesky](assets/bluesky.svg)](https://bsky.app/profile/dw9x.bsky.social)
+[![Mastodon](assets/mastodon.svg)](https://mastodon.social/@dw9)
+[![GitHub](assets/github.svg)](https://github.com/DavisW9)
 
 <br>
 
