@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Davis in serif lettering with glossy blue, purple, and amber project icons" width="100%">
+  <img src="assets/banner-complete.png" alt="Davis in serif lettering with glossy blue, purple, and amber project icons" width="100%">
 </p>
 
 <div align="center">
@@ -11,9 +11,9 @@
 I like making things for the web and small computers you can carry around.<br>
 Curious by nature. Always building something cool.
 
-[![Portfolio](assets/portfolio.svg)](https://daviswatson.site)
-[![DEV](assets/dev.svg)](https://dev.to/davisw9)
-[![Hackaday](assets/hackaday.svg)](https://hackaday.io/DavisW9)
+[![Portfolio](assets/portfolio-logo.svg)](https://daviswatson.site)
+[![DEV](assets/dev-logo.svg)](https://dev.to/davisw9)
+[![Hackaday](assets/hackaday-logo.svg)](https://hackaday.io/DavisW9)
 
 </div>
 
@@ -59,9 +59,9 @@ Curious by nature. Always building something cool.
 
 <div align="center">
 
-[![Bluesky](assets/bluesky.svg)](https://bsky.app/profile/dw9x.bsky.social)
-[![Mastodon](assets/mastodon.svg)](https://mastodon.social/@dw9)
-[![GitHub](assets/github.svg)](https://github.com/DavisW9)
+[![Bluesky](assets/bluesky-logo.svg)](https://bsky.app/profile/dw9x.bsky.social)
+[![Mastodon](assets/mastodon-logo.svg)](https://mastodon.social/@dw9)
+[![GitHub](assets/github-logo.svg)](https://github.com/DavisW9)
 
 <br>
 
